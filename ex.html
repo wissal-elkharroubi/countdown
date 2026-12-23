@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>le compte a rebours</title>
+</head>
+<body>
+    <div class="compte a rebours">
+        <h1 id="id1">10:00</h1>
+    </div>
+    <script>
+        let zone= document.getElementById("id1");
+        let time=10*60;
+        setInterval(()=>{
+            time=time-1;
+            let minutes=Math.floor(time/60);
+            let sec=time%60;
+       if(sec<10){
+       sec="0"+sec;
+       }
+      zone.textContent= minutes+ ":" +sec;
+   
+
+      },1000)
+       if(time<=0) {
+        clearInterval(time);
+        }
+    </script>
+</body>
+</html>
